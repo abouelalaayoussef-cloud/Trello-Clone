@@ -1,0 +1,6 @@
+{
+  "name": "Trello Clone",
+  "description": "A highly interactive, beautiful Trello clone featuring board management, custom lists, drag-and-drop cards, checklists, labels, search, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

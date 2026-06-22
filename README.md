@@ -9,14 +9,8 @@ An interactive, dark-themed, and highly responsive **Trello Clone** equipped wit
 ### 1. Main Dashboard
 The main dashboard features a visual board layout with custom space-wallpaper themes, collapsible sidebar navigation, columns (To Do, In Progress, Review, Done), color-coded labels, and progress tracking indicators.
 
-![Main Dashboard](./src/assets/images/dashboard_screenshot_1782135136433.jpg)
-
 ### 2. AI Copilot Chat & Checklist Generator
 Access the interactive AI agile coach side-drawer to request card audits or ask general workflow questions. Within any card's detail modal, activate the AI checklist generator to instantly parse descriptions and suggest actionable subtasks.
-
-![AI Copilot and Task Details](./src/assets/images/ai_copilot_screenshot_1782135136433.jpg) *(Wait, the actual path of the second image generated is: `./src/assets/images/ai_copilot_screenshot_1782135153973.jpg`)*
-
-![AI Copilot and Task Details](./src/assets/images/ai_copilot_screenshot_1782135153973.jpg)
 
 ---
 
